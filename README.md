@@ -25,7 +25,7 @@ It reads the JSONL data files (`~/.claude/projects/**/*.jsonl`) that Claude Code
 1. Clone or download this repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/claude-monitor-gnome-extension.git
+   git clone https://github.com/miferco97/claude-monitor-gnome-extension.git
    ```
 
 2. Create a symlink to the GNOME Shell extensions directory:
